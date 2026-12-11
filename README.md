@@ -1,4 +1,4 @@
-# Collegiate Content Repository
+# CollegiateX Content Repository
 
 This repository provides a simple landing page for the collegiate content spreadsheet. The spreadsheet is the source of truth; its contents are maintained in Google Sheets rather than copied into this repository.
 
